@@ -2,7 +2,7 @@ import 'package:first_app/dice/dice_container.dart';
 import 'package:first_app/question/quiz.dart';
 import 'package:first_app/question/quiz_container.dart';
 import 'package:first_app/tictactoe/tictactoe_container.dart';
-import 'package:first_app/tictactoe/tictactoe_gameBoard.dart';
+import 'package:first_app/tictactoe/tictactoe_game_board.dart';
 import 'package:flutter/material.dart';
 
 void main() {
